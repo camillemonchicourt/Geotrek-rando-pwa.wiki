@@ -12,5 +12,7 @@ Ce Proof Of Concept a plusieurs limitations, qui peuvent être résolues en y pa
 De mémoire j'avais quand même cablé le GPS, mais je ne suis pas sûr de l'avoir testé.
 
 Toutes ces limitations sont essentiellement dues au temps passé dessus et pourraient être corrigées pour une version de production.
+
 A noter que je n'ai pas creusé la partie «Une application pour tous [les Geotrek]» mais c'est également possible.
+
 Évidemment, il y a quelques bugs présents, mais l'objectif de démontrer si c'est possible ou pas me semble convaincant.
